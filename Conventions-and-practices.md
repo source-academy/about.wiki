@@ -1,6 +1,6 @@
 # NPM Packages
 
-Names should be prefixed with @sourceacademy 
+Packange names should be prefixed with @sourceacademy.
 
 # Package.json Exports vs Main Field
 
