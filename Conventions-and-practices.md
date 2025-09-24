@@ -1,5 +1,7 @@
 # NPM Packages
 
+We use NPM to deploy self-contained TypeScript/JavaScript packages.
+
 Package names should be prefixed with @sourceacademy.
 
 # Package.json Exports vs Main Field
